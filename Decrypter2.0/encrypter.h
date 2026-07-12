@@ -1,0 +1,1 @@
+char* encrypt_message(char** table, char* plaintext, char* keystream);

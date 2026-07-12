@@ -1,0 +1,185 @@
+Starter:
+Since you were so kind as to create a puzzle for me on Christmas, I tought it would be a nice guesture to return the favor! But instead of gifting you one puzzle, you're going to have a few
+extra. Like 4 extra, so 5 in total. Aren't you so spoiled!
+
+While these puzzles are your sole bday gift, there is in fact a reward at the end! They actually fill the same purpose as the one you gave me for Christmas last year. That's right, they will
+lead you to your Christmas gift 3 months from now! Every puzzle will have a Holiday Clue, which will narrow down the location of your gift with each puzzle you solve. Although the first one is free.
+
+Now dont be too intimidated, I designed the first 4 to take about 1-2(ish) hours each. Although I imagine you will figure some out very quickly and others may stump you for a while. If you
+are stumped, each puzzle has a certain person that may be able to help you and you are encouraged to ask questions. But who to ask... The last puzzle is the most difficult, and will
+likely take more than 3 hours. I would recommend getting to that one by mid December at the latest.
+
+How the puzzles work:
+Each puzzle will be in an email format and will contain the following fields:
+    -A title and description
+    -A cyphertext that will need to be decrypted
+    -A secret key, usually completely cencored
+    -A table with missing elements
+    -Clues that will aid you throughout the puzzle. (HINT: At least one clue will always help with either the secret key or table. Others may not make sense right away.)
+    -A sensored solution that you can use to determine how many letters are in the answer.
+    -A Holiday Clue, which you will use to find your gift.
+
+Rules and Notes:
+Only alphabetic characters are encrypted in the cyphertext. Spaces, periods, numbers, and anying not A-Z can and SHOULD be ignored and added back at the end. For example, encrypting the string 
+'test123. 47 6f 6f 64 - 4c 75 63 6b', may yeild something like 'kduv123. 47 6y 6s 64 - 4p 75 63 6q'. The punctuation is only for your readablilty and encryting the numbers 
+would make things far more complicated than I felt reasonale. And yes I am aware I probably crossed that line already.
+
+The solution will be a relevent passphase that you will need to text me. If correct, I will send the next puzzle within 24 hours. If incorrect, you spontaneously combust.
+
+No clues from one puzzle will carry over to the next and the passphrases(solutions) should be obvious once you find them; they are not just random letters and numbers. 
+
+Most, but not all puzzles will use the ascii table.
+
+To prevent you from grinding everything out in one week, the earliest you can recieve the 5th puzzle will be December 1st. Pace yourself young padawan.
+
+Despite solving this myself multiple times, this is still the first time I have written a puzzle at this scale. So while mistakes are unlikely, they are certainly possible.
+If you want me to proof anything if/when you get stuck let me know.
+
+THIS EMAIL CONTAINS NO INFORMATION OR CLUES THAT WILL AID YOU IN THE PUZZLE OTHER THAN THE RULES AND NOTES. So if you are stuck don't come back here.
+
+P.S., I just so happen to be pretty bad at spelling, so I would not recommend trying to brute force anything :)
+
+
+
+NICK
+Title: A puzzle for the Middle child
+Desc: dtinlfeey not a vgirneee cpehir
+Contents:
+
+Happy Birthday! And welcome to hell.
+
+Cyphertext: OAFOFY VPUFTSBLEA. IBGLTYLLI PW GYOCKRF AAB SHXXIDAB ZRCCSGD MO CKMV RNVJQC R COCRXTD, NOXS LUPFFHM TUFRA: 78X998A5NH 72F79GX5 64A6N7 767G94F5
+
+Clues: Ryukyu islands, 9+3=C, 
+
+Secret Key: *****E
+
+Table: 
+    E ? ? ? ? B C F G H I J K L M N O P Q S T U V X Y Z
+    ? ? ? ? B C F G H I J K L M N O P Q S T U V X Y Z E
+    ? ? ? B C F G H I J K L M N O P Q S T U V X Y Z E ?
+    ? ? B C F G H I J K L M N O P Q S T U V X Y Z E ? ?
+    ? B C F G H I J K L M N O P Q S T U V X Y Z E ? ? ?
+    B C F G H I J K L M N O P Q S T U V X Y Z E ? ? ? ?
+    C F G H I J K L M N O P Q S T U V X Y Z E ? ? ? ? B
+    F G H I J K L M N O P Q S T U V X Y Z E ? ? ? ? B C
+    G H I J K L M N O P Q S T U V X Y Z E ? ? ? ? B C F
+    H I J K L M N O P Q S T U V X Y Z E ? ? ? ? B C F G
+    I J K L M N O P Q S T U V X Y Z E ? ? ? ? B C F G H
+    J K L M N O P Q S T U V X Y Z E ? ? ? ? B C F G H I
+    K L M N O P Q S T U V X Y Z E ? ? ? ? B C F G H I J
+    L M N O P Q S T U V X Y Z E ? ? ? ? B C F G H I J K
+    M N O P Q S T U V X Y Z E ? ? ? ? B C F G H I J K L
+    N O P Q S T U V X Y Z E ? ? ? ? B C F G H I J K L M
+    O P Q S T U V X Y Z E ? ? ? ? B C F G H I J K L M N
+    P Q S T U V X Y Z E ? ? ? ? B C F G H I J K L M N O
+    Q S T U V X Y Z E ? ? ? ? B C F G H I J K L M N O P
+    S T U V X Y Z E ? ? ? ? B C F G H I J K L M N O P Q
+    T U V X Y Z E ? ? ? ? B C F G H I J K L M N O P Q S
+    U V X Y Z E ? ? ? ? B C F G H I J K L M N O P Q S T
+    V X Y Z E ? ? ? ? B C F G H I J K L M N O P Q S T U
+    X Y Z E ? ? ? ? B C F G H I J K L M N O P Q S T U V
+    Y Z E ? ? ? ? B C F G H I J K L M N O P Q S T U V X
+    Z E ? ? ? ? B C F G H I J K L M N O P Q S T U V X Y
+
+Solution: ********
+
+Holiday Clue: Colorado
+
+
+Katie:
+Title: A prime example of substitution
+Desc: 7 47 61 31 (7 is the 4th prime, and D is the 4th letter of the alphabet)
+Contents:
+
+Congrats, you made it past the second puzzle! Fun fact, I used to really struggle with the difference between N's and M's in elemetery school. Also my 1st grade classroom name back then was A2.
+
+Clues: Hexagon, Wine stopper, Collection
+
+Plaintext: 
+
+Secret Key: ****
+
+Table:
+
+Solution: *********
+
+Holiday Clue: Outside
+
+
+
+Dad
+Title: Language Barrier
+Desc: A new brand of difficulty 
+Contents:
+
+Congrats you made it past the first puzzle. In order to find the keys you are Looking for, search no further than the b*a*d of the vehicle used to travel to
+you cross country.
+
+Plaintext: ENFTXHGWW EJSUD. OLF XKW ENOUXFX PY XKBE TNJKQH TTD AWTG E VUIIWPHDE FCDYMH. QPQP FSPHILNQU - AADRYY REFFDTSBN JAAEMT, VSDS, CMFQMF, GTN WTHN. - needs to change and be re-encrypted
+
+Clues: Karl Drais, https://2keystavern.com/, July 41th, 9871.
+
+Secret Key: (****)
+burbon
+Table:
+B ? ? ? ? A C D E F G H I J K L M P Q S T V W X Y Z
+? ? ? ? A C D E F G H I J K L M P Q S T V W X Y Z B
+? ? ? A C D E F G H I J K L M P Q S T V W X Y Z B ?
+? ? A C D E F G H I J K L M P Q S T V W X Y Z B ? ?
+? A C D E F G H I J K L M P Q S T V W X Y Z B ? ? ?
+A C D E F G H I J K L M P Q S T V W X Y Z B ? ? ? ?
+C D E F G H I J K L M P Q S T V W X Y Z B ? ? ? ? A
+D E F G H I J K L M P Q S T V W X Y Z B ? ? ? ? A C
+E F G H I J K L M P Q S T V W X Y Z B ? ? ? ? A C D
+F G H I J K L M P Q S T V W X Y Z B ? ? ? ? A C D E
+G H I J K L M P Q S T V W X Y Z B ? ? ? ? A C D E F
+H I J K L M P Q S T V W X Y Z B ? ? ? ? A C D E F G
+I J K L M P Q S T V W X Y Z B ? ? ? ? A C D E F G H
+J K L M P Q S T V W X Y Z B ? ? ? ? A C D E F G H I
+K L M P Q S T V W X Y Z B ? ? ? ? A C D E F G H I J
+L M P Q S T V W X Y Z B ? ? ? ? A C D E F G H I J K
+M P Q S T V W X Y Z B ? ? ? ? A C D E F G H I J K L
+P Q S T V W X Y Z B ? ? ? ? A C D E F G H I J K L M
+Q S T V W X Y Z B ? ? ? ? A C D E F G H I J K L M P
+S T V W X Y Z B ? ? ? ? A C D E F G H I J K L M P Q
+T V W X Y Z B ? ? ? ? A C D E F G H I J K L M P Q S
+V W X Y Z B ? ? ? ? A C D E F G H I J K L M P Q S T 
+W X Y Z B ? ? ? ? A C D E F G H I J K L M P Q S T V
+X Y Z B ? ? ? ? A C D E F G H I J K L M P Q S T V W
+Y Z B ? ? ? ? A C D E F G H I J K L M P Q S T V W X
+Z B ? ? ? ? A C D E F G H I J K L M P Q S T V W X Y
+
+solution: ****
+
+Holiday Clue: Outside
+
+
+
+
+
+Mom
+Title: Baking a devilish dessert
+Desc: Oh boy what flavor?
+Contents:
+
+
+
+
+Jake
+Title: The Final Gambit
+Desc: Uppers, Lowers, and Numbers
+Contents:
+
+Just solve the puzzle, it's that easy. 
+
+Clues:  Trophy, pet name, Einstein
+
+Key: **********
+
+
+Colorado
+Parker
+Outside
+back yard
+neighbors

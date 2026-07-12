@@ -1,0 +1,142 @@
+EMAIL:
+    TITLE: Puzzle for the MIDDLE child
+    Desc: tihs is a verneige cpehir
+    Contents:
+    E ? ? ? ? B C F G H I J K L M N O P Q S T U V X Y Z
+    ? ? ? ? B C F G H I J K L M N O P Q S T U V X Y Z E
+    ? ? ? B C F G H I J K L M N O P Q S T U V X Y Z E ?
+    ? ? B C F G H I J K L M N O P Q S T U V X Y Z E ? ?
+    ? B C F G H I J K L M N O P Q S T U V X Y Z E ? ? ?
+    B C F G H I J K L M N O P Q S T U V X Y Z E ? ? ? ?
+    C F G H I J K L M N O P Q S T U V X Y Z E ? ? ? ? B
+    F G H I J K L M N O P Q S T U V X Y Z E ? ? ? ? B C
+    G H I J K L M N O P Q S T U V X Y Z E ? ? ? ? B C F
+    H I J K L M N O P Q S T U V X Y Z E ? ? ? ? B C F G
+    I J K L M N O P Q S T U V X Y Z E ? ? ? ? B C F G H
+    J K L M N O P Q S T U V X Y Z E ? ? ? ? B C F G H I
+    K L M N O P Q S T U V X Y Z E ? ? ? ? B C F G H I J
+    L M N O P Q S T U V X Y Z E ? ? ? ? B C F G H I J K
+    M N O P Q S T U V X Y Z E ? ? ? ? B C F G H I J K L
+    N O P Q S T U V X Y Z E ? ? ? ? B C F G H I J K L M
+    O P Q S T U V X Y Z E ? ? ? ? B C F G H I J K L M N
+    P Q S T U V X Y Z E ? ? ? ? B C F G H I J K L M N O
+    Q S T U V X Y Z E ? ? ? ? B C F G H I J K L M N O P
+    S T U V X Y Z E ? ? ? ? B C F G H I J K L M N O P Q
+    T U V X Y Z E ? ? ? ? B C F G H I J K L M N O P Q S
+    U V X Y Z E ? ? ? ? B C F G H I J K L M N O P Q S T
+    V X Y Z E ? ? ? ? B C F G H I J K L M N O P Q S T U
+    X Y Z E ? ? ? ? B C F G H I J K L M N O P Q S T U V
+    Y Z E ? ? ? ? B C F G H I J K L M N O P Q S T U V X
+    Z E ? ? ? ? B C F G H I J K L M N O P Q S T U V X Y
+
+    clues: ryukyu islands, rainbow, 9+3=C
+
+    code: OAFOFY VPUFTSBLEA. IBGLTYLLI PW GYOCKRF AAB SHXXIDAB ZRCCSGD MO CKMV RNVJQC R COCRXTD, NOXS LUPFFHM TUFRA: 78X998A5NH 72F79GX5 64A6N7 767G94F5
+
+    Message: There are 5 puzzles. Each puzzle will contain similar elements, a table with missing elements, clues to a secret key, and a code that needs to be solved. Only alphabetic 
+    characters are encrypted. Spaces, periods, numbers, and anying not A-Z can and SHOULD be ignored and added back at the end of each code. For example, encrypting the string 
+    'test123. 47 6f 6f 64 - 4c 75 63 6b', may yeild something like 'kduv123. 47 6y 6s 64 - 4p 75 63 6q'. The punctuation is only for your readablilty and encryting the numbers 
+    would make things far more complicated than I felt reasonale. And yes I am aware I probably crossed that line already. 
+    
+    The code will yeild a relevent passphase that you will need to text me and I will send the next part of the puzzle as well as a character that will be needed for the final 
+    solution. No clues from one puzzle will carry over to the next and the passphrases(solutions) should be obvious once you find them; they are not just random letters and numbers. You 
+    are encouraged to ask questions to whomever you want, but try to limit it to yes or no questions. Finally, I just so happen to be pretty bad at spelling so I would not recommend 
+    trying to brute force this :)
+
+
+
+NICKS Solution:
+    Shift: Edwar(d)
+    Key: Karate
+    MESSAGE 1: REALLY IMPRESSIVE. OBVIOUSLY MY BROTHER HAS OBTAINED VICTORY TO THIS INIGMA I CRAETED, ALSO SUBRACT THREE: 78A998A5AC 72A79BA5 64A6A7 767B94A5
+78A998A5AC 72A79BA5 64A6A7 767B94A5
+45 76 65 72 79   4F 74 68 72   31 73 74   43 48 61 72
+E v e r y  O t h r  1 s t  C H a r
+
+    4576657279 4F746872 317374 43486172
+    EVERY OTHR 1ST CHAR.
+    ROBOTICS
+
+
+
+Jakes Puzzle
+    Shift: SpaceTim(e)
+    Key: STANLEY CUP
+    Title: SUP MATE
+    Desc: Uppers, Lowers, and Numbers
+    Contents: Just solve the puzzle, it's that easy. 
+    Clues:  trophy, pet name, FABRIC
+    PLAINTEXT 1:
+    MESSAGE 1: BRB5/5PBP/1R1P1N2/1N4PQ/RP2K3/7N/1B2N1PQ/1K2R3 - W2P&WIN
+    PLAINTEXT 2:
+    MESSAGE 2: LLUN/NLLL/NLNUNLN/NLNUU/UUNLN/NU/NUNUNLL/NUNUN - FEN
+    SOLUTION: *****# - Ne2f4#
+
+brB5/5pbp/1r1P1n2/1n4PQ/RP2k3/7N/1B2N1pq/1K2R3
+
+
+
+
+
+Dad's Puzzle
+    Shift: B**** - Burbon
+    Key: L*** - Look/regarder
+    Title: Language Barrier
+    Desc: 
+    Contents: Congrats you made it past the first puzzle, and pretty quick too. In order to find the key you are looking for, search no further than the name of the vehicle
+        used to travel to you cross country.
+    Clues: Karl Drais, https://2keystavern.com/, July 14th, 9871.
+
+    PLAINTEXT: ENFTXHGWW EJSUD. OLF XKW ENOUXFX PY XKBE TNJKQH TTD AWTG E VUIIWPHDE FCDYMH. QPQP FSPHILNQU - AADRYY REFFDTSBN IRT, IMQZ, ADYUDM GYKPF, RPL XEE MPFD. GYIKBY MNJWNN.
+    Message 1: SUCCEEDED AGAIN. BUT THE SUBJECT OF THIS PUZZLE CAN READ A DIFFERENT TONGUE. LOOK CAREFULLY - PMNZGF ZAVTNPAHU FKA, FJNG, RNGINJ WFHKV, JKI FSA JOTN. DGXHXG UUGELU.
+    Message 2: LETTER POSITIONS DIX, ZERO, TRENTE TROIS, AND DIX HUIT. REMOVE SPACES
+    Solution: **** - UCLA
+    NOTES: UCLA, Road Bike, Burbon, Water Polo, Look (Bike brand), French, https://www.pnp.co.za/two-keys-scotch-whisky-750ml/p/000000000000135818_EA
+
+
+Katie's Puzzle
+    Shift: Soccer
+    Key: Cork
+    Title: A Prime Example
+    Desc: 7 47 61 31 (7 is the 4th prime, and D is the 4th letter of the alphabet)
+    Plaintext:  a mane inagimed
+                fron a tyzc played with fanily
+                we know as synyc
+    Clues: Wine stopper, torn mcl, (2,a)-(5,c), ascii
+    Solution: Johnathan
+    NOTES: uses a key between letters and prime numbers 
+
+A MANE INAGIMED FRON A TYZC PLAYED WITH FANILY WE KNOW AS SYNYC
+
+SYNYC
+67 97 43 97 109
+c a + a m
+
+a name imagined
+from a tyzc played with family
+we know as synyc
+
+T Y C Z
+71 97 109 101
+g a m e
+
+
+Mom's Puzzle
+    Shift: Monty
+    Key: Short
+    Title: The season for pi
+    Desc:
+    Clues: _ of 4, Shadow, index, ascii
+    PLAINTEXT: When making a pi, you need to know what kind you want to make.  (eleven, thirty two) (seven, five) (six, two) 
+    Solution: (80 69 24) Pecan pie
+    NOTES: ADHD, Coach, Cooking, Youngest, Cats, Monty, 
+
+3.141592653589793238462643383279502884197169399375105820974944592307816406286208998628034825342117067982148086513282306647093844609550582231725359408128481117450284102701938521105559644622948954930381964428810975665933446128475648233786783165271201909145648566923460348610454326648213393607260249141273724587006606315588174881520920962829254091715364367892590360011330530548820466521384146951941511609433057270365759591953092186117381932611793105118548074462379962749567351885752724891227938183011949129833673362440656643086
+
+
+
+OAFOFY VPUFTSBLEA. IBGLTYLLI PW GYOCKRF AAB SHXXIDAB ZRCCSGD MO CKMV RNVJQC R COCRXTD, NOXS LUPFFHM TUFRA
+KARATE KARATEKARA  TEKARATE
+
+gcc -o app .\encrypter.c .\helper.c .\main.c .\runner.c
+./app.exe
